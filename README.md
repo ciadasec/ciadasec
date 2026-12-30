@@ -8,9 +8,9 @@
 
 *Tentando não derrubar a produção desde o primeiro deploy.*
 
-[![X](https://img.shields.io/badge/𝕏-@CIADASEC-09090b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CIADASEC)
-[![GitHub](https://img.shields.io/badge/GitHub-Projetos-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zhz-Pixel?tab=repositories)
-[![LivePix](https://img.shields.io/badge/LivePix-Apoiar-09090b?style=for-the-badge&logo=pix&logoColor=32BCAD)](https://livepix.gg/ciadasec)
+<a href="https://x.com/CIADASEC"><img src="./assets/badges/x.svg" alt="X / @CIADASEC" height="36"></a>
+<a href="https://github.com/Zhz-Pixel?tab=repositories"><img src="./assets/badges/projects.svg" alt="Projetos públicos" height="36"></a>
+<a href="https://livepix.gg/ciadasec"><img src="./assets/badges/livepix.svg" alt="Apoiar via LivePix" height="36"></a>
 
 ![Visitantes](https://komarev.com/ghpvc/?username=Zhz-Pixel&color=555555&style=flat-square&label=VISITANTES)
 ![GitHub Followers](https://img.shields.io/github/followers/Zhz-Pixel?style=flat-square&label=Seguidores&color=555555)
@@ -18,124 +18,87 @@
 
 </div>
 
-## Sobre
+## Sobre mim
 
-Desenvolvedor brasileiro dedicado à criação de aplicações web, automações e soluções digitais.
-
-Meu foco é construir produtos funcionais, com infraestrutura eficiente, interfaces bem elaboradas e o menor custo operacional possível.
-
-Exploro constantemente novas tecnologias, inteligência artificial e possibilidades de desenvolvimento independente.
+Desenvolvedor brasileiro focado em aplicações web, automação e infraestrutura eficiente. Exploro inteligência artificial, segurança e código aberto para criar produtos funcionais, com boas interfaces e baixo custo operacional.
 
 > Uma boa solução não precisa ser complicada. Precisa funcionar.
 
-## Ecossistema de desenvolvimento
-
-### Linguagens e interfaces
-
-![HTML5](https://img.shields.io/badge/HTML5-18181b?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-18181b?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python)
-![JSON](https://img.shields.io/badge/JSON-18181b?style=for-the-badge&logo=json)
-
-### Inteligência artificial
-
-![OpenAI](https://img.shields.io/badge/OpenAI-18181b?style=for-the-badge&logo=openai&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-18181b?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-18181b?style=for-the-badge&logo=claude&logoColor=D97757)
-![Groq](https://img.shields.io/badge/Groq-18181b?style=for-the-badge&logoColor=F55036)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-18181b?style=for-the-badge&logo=openrouter&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-18181b?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-
-### Infraestrutura e banco de dados
-
-![Cloudflare](https://img.shields.io/badge/Cloudflare-18181b?style=for-the-badge&logo=cloudflare)
-![Workers](https://img.shields.io/badge/Workers-18181b?style=for-the-badge&logo=cloudflareworkers)
-![D1](https://img.shields.io/badge/D1_Database-18181b?style=for-the-badge&logo=cloudflare)
-![Durable Objects](https://img.shields.io/badge/Durable_Objects-18181b?style=for-the-badge&logo=cloudflare)
-
-### Ferramentas e ambiente
-
-![Git](https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=for-the-badge&logo=githubactions)
-![VS Code](https://img.shields.io/badge/VS_Code-18181b?style=for-the-badge&logoColor=007ACC)
-![Windows](https://img.shields.io/badge/Windows-18181b?style=for-the-badge&logoColor=0078D4)
-![Discord](https://img.shields.io/badge/Discord-18181b?style=for-the-badge&logo=discord)
-
-## Projeto em destaque
+## Projetos
 
 <table>
 <tr>
 <td width="54%">
-
 <a href="https://github.com/Zhz-Pixel/OpenCountdown">
-<img src="https://raw.githubusercontent.com/Zhz-Pixel/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown" width="100%">
+<img src="https://raw.githubusercontent.com/Zhz-Pixel/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown em uma Smart TV" width="100%">
 </a>
-
 </td>
 <td>
 
-<h2>OpenCountdown</h2>
+**[OpenCountdown](https://github.com/Zhz-Pixel/OpenCountdown)**
 
-Uma experiência interativa de Réveillon para Smart TVs, eventos e celebrações.
+Experiência de Réveillon para Smart TVs: contagem regressiva, fotos pelo QR Code, moderação e fogos digitais em tempo real.
 
-Contagem regressiva, fotografias em tempo real, envio por QR Code e celebrações digitais.
+![Release](https://img.shields.io/github/v/release/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
+![Stars](https://img.shields.io/github/stars/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
+![Licença](https://img.shields.io/github/license/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
 
-<img src="https://img.shields.io/github/v/release/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
-<img src="https://img.shields.io/github/stars/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
-<img src="https://img.shields.io/github/license/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
+[Ver código](https://github.com/Zhz-Pixel/OpenCountdown) · [Experimentar demo](https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1)
 
-<br><br>
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-<a href="https://github.com/Zhz-Pixel/OpenCountdown">
-<img src="https://img.shields.io/badge/Código_fonte-18181b?style=for-the-badge&logo=github">
-</a>
-
-<a href="https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1">
-<img src="https://img.shields.io/badge/Demonstração-18181b?style=for-the-badge&logo=cloudflare">
-</a>
+**[Cia da Sec · Portfólio](https://github.com/Zhz-Pixel/Zhz-Pixel)** — minha identidade visual, apresentação técnica e repositório do próprio perfil.
 
 </td>
 </tr>
 </table>
 
-## Engenharia de software
+## Stack e ferramentas
 
-| Área | Prioridade |
-| :--- | :--- |
-| Performance | Reduzir latência e consumo de recursos. |
-| Segurança | Proteger informações e infraestrutura. |
-| Interface | Criar experiências intuitivas e acessíveis. |
-| Automação | Eliminar tarefas manuais desnecessárias. |
-| Infraestrutura | Manter serviços eficientes e econômicos. |
-| Qualidade | Testar, documentar e validar alterações. |
-| Manutenção | Garantir evolução sem quebrar funcionalidades. |
+**Linguagens e interfaces**
 
-## Atividade no GitHub
+<img src="./assets/badges/html5.svg" alt="HTML5" height="36"> <img src="./assets/badges/css3.svg" alt="CSS3" height="36"> <img src="./assets/badges/javascript.svg" alt="JavaScript" height="36"> <img src="./assets/badges/typescript.svg" alt="TypeScript" height="36"> <img src="./assets/badges/python.svg" alt="Python" height="36"> <img src="./assets/badges/json.svg" alt="JSON" height="36">
+
+**Inteligência artificial**
+
+<img src="./assets/badges/openai.svg" alt="OpenAI" height="36"> <img src="./assets/badges/codex.svg" alt="Codex" height="36"> <img src="./assets/badges/claude.svg" alt="Claude" height="36"> <img src="./assets/badges/groq.svg" alt="Groq" height="36"> <img src="./assets/badges/openrouter.svg" alt="OpenRouter" height="36"> <img src="./assets/badges/mcp.svg" alt="MCP" height="36">
+
+**Infraestrutura e dados**
+
+<img src="./assets/badges/cloudflare.svg" alt="Cloudflare" height="36"> <img src="./assets/badges/workers.svg" alt="Workers" height="36"> <img src="./assets/badges/d1.svg" alt="D1 Database" height="36"> <img src="./assets/badges/durable.svg" alt="Durable Objects" height="36">
+
+**Ferramentas e ambiente**
+
+<img src="./assets/badges/git.svg" alt="Git" height="36"> <img src="./assets/badges/github.svg" alt="GitHub" height="36"> <img src="./assets/badges/actions.svg" alt="GitHub Actions" height="36"> <img src="./assets/badges/vscode.svg" alt="VS Code" height="36"> <img src="./assets/badges/windows.svg" alt="Windows" height="36"> <img src="./assets/badges/discord.svg" alt="Discord" height="36">
+
+## Como trabalho
+
+Performance · Segurança · Interface · Automação · Qualidade
+
+**Ideia → Protótipo → Testes → Deploy → Monitoramento → Evolução**
+
+## Atividade
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zhz-Pixel&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zhz-Pixel&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="Estatísticas do GitHub">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zhz-Pixel&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Linguagens públicas">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zhz-Pixel&layout=compact&theme=transparent&hide_border=true" alt="Linguagens">
-
-<img width="98%" src="https://streak-stats.demolab.com/?user=Zhz-Pixel&theme=transparent&hide_border=true" alt="Sequência de contribuições">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zhz-Pixel&theme=github-compact&hide_border=true" alt="Histórico de atividade">
+<img width="98%" src="https://streak-stats.demolab.com/?user=Zhz-Pixel&amp;theme=transparent&amp;hide_border=true" alt="Sequência de contribuições">
 
 </div>
 
-## Desenvolvimento contínuo
+---
 
-```text
-IDEIA
-  |
-  +-- Planejamento
-  +-- Desenvolvimento
-  +-- Testes
-  +-- Otimização
-  +-- Deploy
-  +-- Monitoramento
-  |
-  +-- Próxima versão
+<div align="center">
+
+**Gostou dos projetos?** Apoie o desenvolvimento independente.
+
+<a href="https://livepix.gg/ciadasec"><img src="./assets/badges/livepix.svg" alt="Apoiar via LivePix" height="36"></a>
+
+<sub>Os nomes e símbolos de ferramentas identificam tecnologias; não representam patrocínio ou vínculo. [Créditos dos ícones](./assets/badges/CREDITS.md).</sub>
+
+</div>
