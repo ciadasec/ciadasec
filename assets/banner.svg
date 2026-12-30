@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">CIA DA SEC — Web, automação e segurança</title><desc id="desc">Identidade visual azul e laranja, inspirada em terminais e código.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08112b"/><stop offset="1" stop-color="#19132f"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243cfb"/><stop offset="1" stop-color="#0b1a93"/></linearGradient>
+ <linearGradient id="ember" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb46d"/><stop offset=".55" stop-color="#ff6e30"/><stop offset="1" stop-color="#a53b25"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8d9edb" stroke-opacity=".09"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="360" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/>
+ <path d="M740 360 1198 36 1200 360Z" fill="#0c1a48"/>
+ <path d="M820 360 1200 81 1200 200 984 360Z" fill="url(#beam)"/>
+ <path d="M923 360 1200 160 1200 235 1024 360Z" fill="url(#ember)"/>
+ <path d="M905 0 752 116 810 116 970 0Z" fill="url(#ember)" opacity=".95"/>
+ <path d="M1060 0 931 94 1008 94 1136 0Z" fill="#3049ff" opacity=".8"/>
+ <g fill="#d2dcff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17"><text x="64" y="63" opacity=".72">GITHUB / ZHZ-PIXEL</text><text x="64" y="293" opacity=".66">OPEN SOURCE   /   BUILD   /   SHIP</text></g>
+ <rect x="64" y="83" width="57" height="4" rx="2" fill="#ff8452"/>
+ <text x="61" y="171" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" fill="#fff" letter-spacing="-3">CIA DA SEC.</text>
+ <text x="64" y="222" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#c4d0ef">Web, automação e segurança.</text>
+ <g transform="translate(961 125)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#f0f4ff" stroke-width="10" opacity=".9"><path d="M-10 0-45 35-10 70M70 0 105 35 70 70M48-9 13 79"/></g>
+ </g><rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#6674ac" stroke-opacity=".25" stroke-width="2"/></svg>
