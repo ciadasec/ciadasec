@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Cia da Sec — Web, automação e segurança" width="100%">
+<img src="./assets/cia-da-sec-banner.png" alt="Cia da Sec — Web, automação e segurança" width="100%">
 
 <br>
+
+<h1>Cia da Sec</h1>
 
 **Tentando não derrubar a produção.**
 
