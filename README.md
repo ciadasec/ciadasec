@@ -84,9 +84,6 @@ Performance · Segurança · Interface · Automação · Qualidade
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zhz-Pixel&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="Estatísticas do GitHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zhz-Pixel&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Linguagens públicas">
-
 <img width="98%" src="https://streak-stats.demolab.com/?user=Zhz-Pixel&amp;theme=transparent&amp;hide_border=true" alt="Sequência de contribuições">
 
 </div>
