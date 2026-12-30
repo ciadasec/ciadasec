@@ -9,12 +9,12 @@
 *Tentando não derrubar a produção desde o primeiro deploy.*
 
 <a href="https://x.com/CIADASEC"><img src="./assets/badges/x.svg" alt="X / @CIADASEC" height="36"></a>
-<a href="https://github.com/Zhz-Pixel?tab=repositories"><img src="./assets/badges/projects.svg" alt="Projetos públicos" height="36"></a>
+<a href="https://github.com/ciadasec?tab=repositories"><img src="./assets/badges/projects.svg" alt="Projetos públicos" height="36"></a>
 <a href="https://livepix.gg/ciadasec"><img src="./assets/badges/livepix.svg" alt="Apoiar via LivePix" height="36"></a>
 
-![Visitantes](https://komarev.com/ghpvc/?username=Zhz-Pixel&color=555555&style=flat-square&label=VISITANTES)
-![GitHub Followers](https://img.shields.io/github/followers/Zhz-Pixel?style=flat-square&label=Seguidores&color=555555)
-![GitHub Stars](https://img.shields.io/github/stars/Zhz-Pixel?style=flat-square&label=Estrelas&color=555555)
+![Visitantes](https://komarev.com/ghpvc/?username=ciadasec&color=555555&style=flat-square&label=VISITANTES)
+![GitHub Followers](https://img.shields.io/github/followers/ciadasec?style=flat-square&label=Seguidores&color=555555)
+![GitHub Stars](https://img.shields.io/github/stars/ciadasec?style=flat-square&label=Estrelas&color=555555)
 
 </div>
 
@@ -29,28 +29,28 @@ Desenvolvedor brasileiro focado em aplicações web, automação e infraestrutur
 <table>
 <tr>
 <td width="54%">
-<a href="https://github.com/Zhz-Pixel/OpenCountdown">
-<img src="https://raw.githubusercontent.com/Zhz-Pixel/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown em uma Smart TV" width="100%">
+<a href="https://github.com/ciadasec/OpenCountdown">
+<img src="https://raw.githubusercontent.com/ciadasec/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown em uma Smart TV" width="100%">
 </a>
 </td>
 <td>
 
-**[OpenCountdown](https://github.com/Zhz-Pixel/OpenCountdown)**
+**[OpenCountdown](https://github.com/ciadasec/OpenCountdown)**
 
 Experiência de Réveillon para Smart TVs: contagem regressiva, fotos pelo QR Code, moderação e fogos digitais em tempo real.
 
-![Release](https://img.shields.io/github/v/release/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
-![Stars](https://img.shields.io/github/stars/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
-![Licença](https://img.shields.io/github/license/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555)
+![Release](https://img.shields.io/github/v/release/ciadasec/OpenCountdown?style=flat-square&color=555555)
+![Stars](https://img.shields.io/github/stars/ciadasec/OpenCountdown?style=flat-square&color=555555)
+![Licença](https://img.shields.io/github/license/ciadasec/OpenCountdown?style=flat-square&color=555555)
 
-[Ver código](https://github.com/Zhz-Pixel/OpenCountdown) · [Experimentar demo](https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1)
+[Ver código](https://github.com/ciadasec/OpenCountdown) · [Experimentar demo](https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1)
 
 </td>
 </tr>
 <tr>
 <td colspan="2">
 
-**[Cia da Sec · Portfólio](https://github.com/Zhz-Pixel/Zhz-Pixel)** — minha identidade visual, apresentação técnica e repositório do próprio perfil.
+**[Cia da Sec · Portfólio](https://github.com/ciadasec/ciadasec)** — minha identidade visual, apresentação técnica e repositório do próprio perfil.
 
 </td>
 </tr>
@@ -84,7 +84,7 @@ Performance · Segurança · Interface · Automação · Qualidade
 
 <div align="center">
 
-<img width="98%" src="https://streak-stats.demolab.com/?user=Zhz-Pixel&amp;theme=transparent&amp;hide_border=true" alt="Sequência de contribuições">
+<img width="98%" src="https://streak-stats.demolab.com/?user=ciadasec&amp;theme=transparent&amp;hide_border=true" alt="Sequência de contribuições">
 
 </div>
 
