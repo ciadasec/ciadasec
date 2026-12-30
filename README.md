@@ -2,52 +2,66 @@
 
 <img src="./assets/cia-da-sec-banner.png" alt="Cia da Sec" width="100%">
 
-<h1>Cia da Sec</h1>
+# Cia da Sec
 
-**Tentando não derrubar a produção.**
+**Software, automação e infraestrutura.**
 
-[![Twitter](https://img.shields.io/badge/𝕏-@CIADASEC-000000?style=for-the-badge)](https://x.com/CIADASEC)
-[![GitHub](https://img.shields.io/badge/GitHub-Zhz--Pixel-181717?style=for-the-badge&logo=github)](https://github.com/Zhz-Pixel)
-![Brasil](https://img.shields.io/badge/Brasil-009739?style=for-the-badge)
+*Tentando não derrubar a produção desde o primeiro deploy.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=Zhz-Pixel&color=grey&style=flat-square&label=VISITAS)
+[![X](https://img.shields.io/badge/𝕏-@CIADASEC-09090b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CIADASEC)
+[![GitHub](https://img.shields.io/badge/GitHub-Projetos-09090b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zhz-Pixel?tab=repositories)
+[![LivePix](https://img.shields.io/badge/LivePix-Apoiar-09090b?style=for-the-badge&logo=pix&logoColor=32BCAD)](https://livepix.gg/ciadasec)
+
+![Visitantes](https://komarev.com/ghpvc/?username=Zhz-Pixel&color=555555&style=flat-square&label=VISITANTES)
+![GitHub Followers](https://img.shields.io/github/followers/Zhz-Pixel?style=flat-square&label=Seguidores&color=555555)
+![GitHub Stars](https://img.shields.io/github/stars/Zhz-Pixel?style=flat-square&label=Estrelas&color=555555)
 
 </div>
 
-## Sobre mim
+## Sobre
 
-Desenvolvedor brasileiro interessado em tecnologia, automação, segurança e infraestrutura serverless.
+Desenvolvedor brasileiro dedicado à criação de aplicações web, automações e soluções digitais.
 
-Construo aplicações que resolvem problemas reais, exploro novas tecnologias e transformo ideias em experiências digitais.
+Meu foco é construir produtos funcionais, com infraestrutura eficiente, interfaces bem elaboradas e o menor custo operacional possível.
 
-- Desenvolvimento de aplicações web.
-- Automação de processos e integrações.
-- Infraestrutura serverless e APIs.
-- Otimização de desempenho e recursos.
-- Desenvolvimento de projetos open source.
+Exploro constantemente novas tecnologias, inteligência artificial e possibilidades de desenvolvimento independente.
 
-## Tecnologias e ferramentas
+> Uma boa solução não precisa ser complicada. Precisa funcionar.
 
-**Desenvolvimento**
+## Ecossistema de desenvolvimento
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+### Linguagens e interfaces
 
-**Infraestrutura e armazenamento**
+![HTML5](https://img.shields.io/badge/HTML5-18181b?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-18181b?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python)
+![JSON](https://img.shields.io/badge/JSON-18181b?style=for-the-badge&logo=json)
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Workers](https://img.shields.io/badge/Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
-![D1](https://img.shields.io/badge/Cloudflare_D1-242424?style=for-the-badge)
-![Durable Objects](https://img.shields.io/badge/Durable_Objects-242424?style=for-the-badge)
+### Inteligência artificial
 
-**Ambiente de desenvolvimento**
+![OpenAI](https://img.shields.io/badge/OpenAI-18181b?style=for-the-badge&logo=openai&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-18181b?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-18181b?style=for-the-badge&logo=claude&logoColor=D97757)
+![Groq](https://img.shields.io/badge/Groq-18181b?style=for-the-badge&logoColor=F55036)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-18181b?style=for-the-badge&logo=openrouter&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-18181b?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
+### Infraestrutura e banco de dados
+
+![Cloudflare](https://img.shields.io/badge/Cloudflare-18181b?style=for-the-badge&logo=cloudflare)
+![Workers](https://img.shields.io/badge/Workers-18181b?style=for-the-badge&logo=cloudflareworkers)
+![D1](https://img.shields.io/badge/D1_Database-18181b?style=for-the-badge&logo=cloudflare)
+![Durable Objects](https://img.shields.io/badge/Durable_Objects-18181b?style=for-the-badge&logo=cloudflare)
+
+### Ferramentas e ambiente
+
+![Git](https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=for-the-badge&logo=githubactions)
+![VS Code](https://img.shields.io/badge/VS_Code-18181b?style=for-the-badge&logoColor=007ACC)
+![Windows](https://img.shields.io/badge/Windows-18181b?style=for-the-badge&logoColor=0078D4)
+![Discord](https://img.shields.io/badge/Discord-18181b?style=for-the-badge&logo=discord)
 
 ## Projeto em destaque
 
@@ -55,81 +69,73 @@ Construo aplicações que resolvem problemas reais, exploro novas tecnologias e 
 <tr>
 <td width="54%">
 
-<a href="https://github.com/Zhz-Pixel/OpenCountdown"><img src="https://raw.githubusercontent.com/Zhz-Pixel/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown em uma Smart TV" width="100%"></a>
+<a href="https://github.com/Zhz-Pixel/OpenCountdown">
+<img src="https://raw.githubusercontent.com/Zhz-Pixel/OpenCountdown/main/docs/assets/contagem.jpg" alt="OpenCountdown" width="100%">
+</a>
 
 </td>
 <td>
 
-<h3>OpenCountdown</h3>
+<h2>OpenCountdown</h2>
 
-Uma experiência interativa de Réveillon desenvolvida especialmente para Smart TVs.
+Uma experiência interativa de Réveillon para Smart TVs, eventos e celebrações.
 
-- Contagem regressiva em tempo real.
-- Envio de fotos por QR Code.
-- Moderação de conteúdo.
-- Fogos digitais.
-- Interface otimizada para televisões.
+Contagem regressiva, fotografias em tempo real, envio por QR Code e celebrações digitais.
 
-<a href="https://github.com/Zhz-Pixel/OpenCountdown"><img src="https://img.shields.io/github/stars/Zhz-Pixel/OpenCountdown?style=flat-square&color=yellow" alt="Stars"></a>
-<a href="https://github.com/Zhz-Pixel/OpenCountdown"><img src="https://img.shields.io/github/license/Zhz-Pixel/OpenCountdown?style=flat-square" alt="License"></a>
+<img src="https://img.shields.io/github/v/release/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
+<img src="https://img.shields.io/github/stars/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
+<img src="https://img.shields.io/github/license/Zhz-Pixel/OpenCountdown?style=flat-square&color=555555">
 
-<a href="https://github.com/Zhz-Pixel/OpenCountdown">Repositório</a> · <a href="https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1">Demonstração ao vivo</a>
+<br><br>
+
+<a href="https://github.com/Zhz-Pixel/OpenCountdown">
+<img src="https://img.shields.io/badge/Código_fonte-18181b?style=for-the-badge&logo=github">
+</a>
+
+<a href="https://opencountdown.ciadasec.workers.dev/?k=demo-publico&ensaio=1">
+<img src="https://img.shields.io/badge/Demonstração-18181b?style=for-the-badge&logo=cloudflare">
+</a>
 
 </td>
 </tr>
 </table>
 
-## Princípios de desenvolvimento
+## Engenharia de software
 
-| Princípio | Objetivo |
+| Área | Prioridade |
 | :--- | :--- |
-| Performance | Fazer mais consumindo menos recursos. |
-| Segurança | Proteger dados e reduzir vulnerabilidades. |
-| Simplicidade | Evitar complexidade desnecessária. |
-| Confiabilidade | Construir aplicações preparadas para produção. |
-| Evolução | Melhorar continuamente, seguindo SemVer. |
+| Performance | Reduzir latência e consumo de recursos. |
+| Segurança | Proteger informações e infraestrutura. |
+| Interface | Criar experiências intuitivas e acessíveis. |
+| Automação | Eliminar tarefas manuais desnecessárias. |
+| Infraestrutura | Manter serviços eficientes e econômicos. |
+| Qualidade | Testar, documentar e validar alterações. |
+| Manutenção | Garantir evolução sem quebrar funcionalidades. |
 
 ## Atividade no GitHub
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zhz-Pixel&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas do GitHub">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zhz-Pixel&layout=compact&theme=transparent&hide_border=true" alt="Linguagens utilizadas">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Zhz-Pixel&show_icons=true&theme=transparent&hide_border=true" alt="Estatísticas">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zhz-Pixel&theme=github-compact&hide_border=true" alt="Gráfico de contribuições">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zhz-Pixel&layout=compact&theme=transparent&hide_border=true" alt="Linguagens">
 
-</div>
+<img width="98%" src="https://streak-stats.demolab.com/?user=Zhz-Pixel&theme=transparent&hide_border=true" alt="Sequência de contribuições">
 
-## Versionamento
-
-![SemVer](https://img.shields.io/badge/Semantic_Versioning-2.0.0-3F4551?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open_Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white)
-
-Utilizo versionamento semântico para manter as atualizações organizadas, previsíveis e documentadas.
-
-| Versão | Significado |
-| :--- | :--- |
-| MAJOR | Mudanças incompatíveis |
-| MINOR | Novas funcionalidades |
-| PATCH | Correções e otimizações compatíveis |
-
-## Contribuições
-
-Encontrou um problema ou teve uma ideia interessante?
-
-Issues, pull requests e sugestões são sempre bem-vindas nos meus projetos públicos.
-
----
-
-<div align="center">
-
-**Cia da Sec**
-
-<sub>O código compila. O resto a gente investiga.</sub>
-
-<br><br>
-
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-2ea44f?style=flat-square)
-![Production](https://img.shields.io/badge/Produção-Sob_observação-orange?style=flat-square)
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zhz-Pixel&theme=github-compact&hide_border=true" alt="Histórico de atividade">
 
 </div>
+
+## Desenvolvimento contínuo
+
+```text
+IDEIA
+  |
+  +-- Planejamento
+  +-- Desenvolvimento
+  +-- Testes
+  +-- Otimização
+  +-- Deploy
+  +-- Monitoramento
+  |
+  +-- Próxima versão
